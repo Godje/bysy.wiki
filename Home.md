@@ -35,6 +35,15 @@ Develop | Notes app | Synchronization
 
 ### Detail
 
-edit later.
+Detail is the a more detailed description as to what exactly you're doing within the project, within the given sector. It is, just as `Project` and `Sector` are, a categorical value. Meaning that it is meant to be repeated, or re-used.
 
-##### welp, its coming later
+Using the example that was used previously for the Project. `Fixing bug #13` can take more than one session. Or designing Icons can take more than one session to make. You can freely repeat those values, since they are categorical, and are meant to be re-used.
+
+### Comments
+
+Comments are free-to-use optional values. They are the fourth argument in the `start` command. I included them solely for internal noting. The comments are specific to each session, are not displayed in the `list` command. 
+
+```
+Develop | Todo | Fixing bug #13 | Creating a separate module for the component
+Develop | Todo | Fixing bug #13 | Removing merge conflicts before PR
+```
