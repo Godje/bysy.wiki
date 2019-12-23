@@ -1,7 +1,12 @@
 # Changelog
 
 Or something along the lines of that
-
+### 1.x
+#### 1.1
+- CSV output.
+- Version bump in README.md
+#### 1.0
+- Confirmed `edit` working on MacOS
 ### 0.9
 #### 0.9.2
 - The `bysy edit` now edits the actually configured class
